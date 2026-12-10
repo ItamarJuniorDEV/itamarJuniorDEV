@@ -17,8 +17,6 @@ Minha base de trabalho está em backend: desenho de endpoints, validação, aute
 
 Já atuei em desenvolvimento backend e frontend, Scrum Master e melhoria de processos em times de software. Atualmente continuo aprofundando arquitetura e decisões de projeto a partir de aplicações práticas.
 
-**English:** Backend developer primarily focused on PHP/Laravel and PHP fundamentals, with complementary Node.js experience.
-
 ## Projetos em destaque
 
 | Projeto | Stack | Destaques técnicos |
